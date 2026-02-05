@@ -1,10 +1,10 @@
-# 🚚 GreenRoute — Privacy-First Last-Mile Delivery Optimization Platform
+# GreenRoute — Privacy-First Last-Mile Delivery Optimization Platform
 
 A collaborative, ML-driven last-mile optimization engine that reduces empty miles, increases vehicle fill rates, and lowers emissions per package — without exposing carrier-sensitive data.
 
 ---
 
-## 📌 Problem Statement
+## Problem Statement
 
 Last-mile delivery contributes disproportionately to logistics emissions and operational inefficiency due to:
 
@@ -21,7 +21,7 @@ Carriers cannot collaborate effectively because sharing operational data risks e
 
 ---
 
-## 💡 Our Solution
+## Our Solution
 
 GreenRoute is a **privacy-first, cross-carrier last-mile optimization platform** that enables safe collaboration using anonymized metadata.
 
@@ -31,7 +31,7 @@ Instead of optimizing a single fleet, we optimize the **last-mile network layer*
 
 ---
 
-## 🎯 Core Objectives
+## Core Objectives
 
 - Reduce empty miles in last-mile delivery
 - Increase vehicle utilization
@@ -43,7 +43,7 @@ Instead of optimizing a single fleet, we optimize the **last-mile network layer*
 
 ---
 
-## ⭐ Unique Selling Points
+## Unique Selling Points
 
 ### Privacy-First Collaboration
 Uses anonymized operational metadata only — no customer or pricing exposure.
@@ -62,7 +62,7 @@ Recommends EVs, e-bikes, and micro-hub dispatch where feasible.
 
 ---
 
-## 🧠 System Architecture
+## System Architecture
 Carrier Systems → Metadata Anonymizer → Demand Clustering Engine → Capacity Matcher → Route Consolidation Layer → Modal Shift Optimizer → Dispatch Recommendations
 
 ### Components
@@ -91,7 +91,7 @@ Carrier Systems → Metadata Anonymizer → Demand Clustering Engine → Capacit
 
 ---
 
-## 🔬 Optimization Logic
+## Optimization Logic
 
 The optimizer evaluates:
 
@@ -114,7 +114,7 @@ Carrier participation rules
 
 ---
 
-## 📊 Key Metrics Tracked
+## Key Metrics Tracked
 
 - Vehicle fill rate %
 - Empty miles reduced
@@ -126,7 +126,7 @@ Carrier participation rules
 
 ---
 
-## 🛡 Privacy & Trust Model
+## Privacy & Trust Model
 
 We never collect:
 
@@ -145,7 +145,7 @@ All collaboration is carrier-controlled and opt-in.
 
 ---
 
-## ⚙️ Workflow
+## Workflow
 
 1. Carriers submit anonymized metadata
 2. System clusters demand
@@ -159,7 +159,7 @@ All collaboration is carrier-controlled and opt-in.
 
 ---
 
-## 🌱 Environmental Impact
+## Environmental Impact
 
 Optimization reduces emissions through:
 
@@ -173,7 +173,7 @@ Carbon reduction is embedded in optimization — not post-analysis.
 
 ---
 
-## 💰 Incentive Mechanism
+## Incentive Mechanism
 
 Savings are distributed based on:
 
@@ -190,7 +190,7 @@ This ensures:
 
 ---
 
-## 🧪 Example Scenario
+## Example Scenario
 
 Without Platform:
 - 3 carriers deliver to same area
@@ -206,7 +206,7 @@ With Platform:
 
 ---
 
-## 🚀 Scalability
+## Scalability
 
 Designed to scale across:
 
@@ -220,7 +220,7 @@ Architecture supports plug-in optimization modules.
 
 ---
 
-## 🔧 Tech Stack (Example — Customize)
+## Tech Stack
 
 - ML Clustering: Python / Scikit-learn
 - Optimization Engine: OR-Tools
@@ -232,7 +232,7 @@ Architecture supports plug-in optimization modules.
 
 ---
 
-## 🧭 Why This Is Still Last-Mile Optimization
+## Why This Is Still Last-Mile Optimization
 
 We optimize:
 
@@ -245,7 +245,7 @@ Collaboration is the method — last-mile efficiency is the target.
 
 ---
 
-## 🏁 Future Enhancements
+## Future Enhancements
 
 - Real-time traffic-aware consolidation
 - Predictive demand heatmaps
@@ -255,13 +255,13 @@ Collaboration is the method — last-mile efficiency is the target.
 
 ---
 
-## 📣 Conclusion
+## Conclusion
 
 GreenRoute transforms last-mile delivery from isolated fleet optimization to **privacy-safe network optimization**, achieving measurable efficiency and emission reduction without compromising competition or workflows.
 
 ---
 
-## 👥 Team
+## Team REDSTONE:
 1. Sutharsan T.P.
 2. Pebin Joseph A.
 3. M. Santhosh
